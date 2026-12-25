@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Portfolio of Ashish Ranjan -->
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Ashish Ranjan | Java Full Stack Developer</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Figtree:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <canvas id="bg" aria-hidden="true"></canvas>
+    <div id="load" aria-hidden="true">0</div>
+    <div id="bar"></div>
+    <div id="glow"></div>
+    <nav>
+      <div>
+        <a href="#story">Home</a><a href="#about">Skills</a
+        ><a href="#work">Work</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+    <section id="story">
+      <div class="stage">
+        <span
+          class="fl"
+          aria-hidden="true"
+          style="left: 6%; top: 18%; animation-delay: -0s"
+          >☕ Java 21</span
+        ><span
+          class="fl"
+          aria-hidden="true"
+          style="left: 76%; top: 22%; animation-delay: -1s"
+          >🍃 Spring Boot</span
+        ><span
+          class="fl"
+          aria-hidden="true"
+          style="left: 9%; top: 66%; animation-delay: -2s"
+          >⚛ React.js</span
+        ><span
+          class="fl"
+          aria-hidden="true"
+          style="left: 82%; top: 60%; animation-delay: -3s"
+          >⚡ Kafka</span
+        ><span
+          class="fl"
+          aria-hidden="true"
+          style="left: 68%; top: 80%; animation-delay: -4s"
+          >🧠 Spring AI</span
+        ><span
+          class="fl"
+          aria-hidden="true"
+          style="left: 22%; top: 40%; animation-delay: -5s"
+          >🐳 Docker</span
+        ><span
+          class="fl"
+          aria-hidden="true"
+          style="left: 74%; top: 42%; animation-delay: -6s"
+          >🗄 PostgreSQL</span
+        >
+        <img id="photo" src="photo.jpg" alt="Ashish Ranjan" />
+        <h1 class="w" id="top">Ashish</h1>
+        <p class="w" id="bot" aria-hidden="false">Ranjan</p>
+        <div id="cards"></div>
+        <p class="tag">
+          Java full stack developer. Scroll, then tap a card to see how it
+          works.
+        </p>
+        <div class="count" aria-hidden="true">
+          <small id="lab">Scroll down</small><span id="num">00</span>
+        </div>
+      </div>
+    </section>
+    <div class="mq" aria-hidden="true"><div id="mq"></div></div>
+    <main>
+      <div class="stats">
+        <div><b data-n="2.5">2.5</b>years of experience</div>
+        <div><b data-n="4">4</b>payment gateway services</div>
+        <div><b data-n="5">5</b>Testing Baba services</div>
+        <div><b data-n="7">7</b>webhook delivery attempts</div>
+      </div>
+      <h2 id="about">Skills</h2>
+      <div class="bento">
+        <div>
+          <h3>Backend</h3>
+          <i>Java</i><i>Spring Boot</i><i>Spring MVC</i><i>Spring Data JPA</i
+          ><i>Hibernate</i><i>REST APIs</i><i>Microservices</i>
+        </div>
+        <div>
+          <h3>Frontend and data</h3>
+          <i>React.js</i><i>Tailwind CSS</i><i>JavaScript</i><i>HTML</i
+          ><i>CSS</i><i>SQL</i><i>MySQL</i><i>PostgreSQL</i><i>MongoDB</i>
+        </div>
+        <div>
+          <h3>AI</h3>
+          <i>Spring AI</i><i>LLM integration</i><i>RAG</i><i>PGVector</i
+          ><i>Embeddings</i>
+        </div>
+        <div>
+          <h3>Cloud, security and tools</h3>
+          <i>Kafka</i><i>Redis</i><i>AWS S3</i><i>Docker</i><i>Kubernetes</i
+          ><i>Nginx</i><i>GitHub Actions</i><i>Spring Security</i><i>JWT</i
+          ><i>OAuth2</i><i>Prometheus</i><i>Grafana</i><i>Zipkin</i>
+        </div>
+      </div>
+      <h2 id="work">Work</h2>
+      <div class="proj">
+        <h3>Software Engineer, Flucent Technologies</h3>
+        <p>
+          Noida, June 2024 to present. REST APIs, microservices, security and
+          data layers with Java and Spring Boot.
+        </p>
+      </div>
+      <div class="proj">
+        <h3>Razorpay-inspired payment gateway</h3>
+        <p>
+          Encrypted card vault, idempotency, Kafka outbox, signed webhooks and
+          settlements.
+        </p>
+        <div class="pipe">
+          <span style="--n: 0">Checkout</span><span style="--n: 1">Vault</span
+          ><span style="--n: 2">Gateway</span><span style="--n: 3">Bank</span
+          ><span style="--n: 4">Settlement</span>
+        </div>
+      </div>
+      <div class="proj">
+        <h3>Testing Baba, live e-learning platform</h3>
+        <p>
+          Spring Boot microservices, React.js, MongoDB, Redis, AWS S3, Docker
+          and Nginx.
+        </p>
+        <div class="pipe">
+          <span style="--n: 0">React app</span><span style="--n: 1">Nginx</span
+          ><span style="--n: 2">Services</span><span style="--n: 3">Kafka</span
+          ><span style="--n: 4">Database</span>
+        </div>
+      </div>
+      <div class="proj">
+        <h3>Education</h3>
+        <p>B.Tech, Dehradun Institute of Technology, 2020 to 2024, CGPA 7.8</p>
+      </div>
+      <h2>How I designed it</h2>
+      <p>Tap a topic to see why and how, as a moving flow.</p>
+      <div class="links" id="topics" style="margin-top: 14px"></div>
+      <h2 id="contact">Let’s talk</h2>
+      <div class="links">
+        <a href="mailto:ashishsingh829585@gmail.com">✉ Email me</a
+        ><a href="tel:+916397829585">☎ +91-639-782-9585</a
+        ><a
+          target="_blank"
+          rel="noopener"
+          href="https://github.com/ashishranjan9585"
+          >GitHub</a
+        ><a
+          target="_blank"
+          rel="noopener"
+          href="https://www.linkedin.com/in/ashish-ranjan-38642a22b/"
+          >LinkedIn</a
+        >
+      </div>
+      <p style="text-align: center; margin-top: 60px; color: #888">
+        Designed and built by Ashish Ranjan
+      </p>
+    </main>
+    <dialog id="dlg" aria-labelledby="dt">
+      <h3 id="dt"></h3>
+      <p id="dy"></p>
+      <p id="dh"></p>
+      <ol id="ds"></ol>
+      <button onclick="dlg.close()">Close</button>
+    </dialog>
+    <script src="script.js"></script>
+  </body>
+</html>
